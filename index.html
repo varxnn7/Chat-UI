@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Chat Application UI</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2>Chats</h2>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                placeholder="Search..."
+            >
+
+        </div>
+
+        <div class="contact active">
+
+            <img
+                src="https://i.pravatar.cc/50?img=12"
+                alt="User"
+            >
+
+            <div>
+
+                <h4>John</h4>
+
+                <p>Online</p>
+
+            </div>
+
+        </div>
+
+        <div class="contact">
+
+            <img
+                src="https://i.pravatar.cc/50?img=20"
+                alt="User"
+            >
+
+            <div>
+
+                <h4>Emma Watson</h4>
+
+                <p>Typing...</p>
+
+            </div>
+
+        </div>
+
+        <div class="contact">
+
+            <img
+                src="https://i.pravatar.cc/50?img=30"
+                alt="User"
+            >
+
+            <div>
+
+                <h4>Alex</h4>
+
+                <p>Last seen 5 min ago</p>
+
+            </div>
+
+        </div>
+
+        <div class="contact">
+
+            <img
+                src="https://i.pravatar.cc/50?img=45"
+                alt="User"
+            >
+
+            <div>
+
+                <h4>Andrew</h4>
+
+                <p>Offline</p>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="chat-area">
+
+        <div class="chat-header">
+
+            <div class="header-user">
+
+                <img
+                    src="https://i.pravatar.cc/50?img=12"
+                    alt="User"
+                >
+
+                <div>
+
+                    <h3>Weekend</h3>
+
+                    <span>Online</span>
+
+                </div>
+
+            </div>
+
+            <div class="header-icons">
+
+                <i class="fas fa-phone"></i>
+
+                <i class="fas fa-video"></i>
+
+                <i class="fas fa-ellipsis-vertical"></i>
+
+            </div>
+
+        </div>
+
+        <div
+            class="chat-box"
+            id="chatBox"
+        >
+
+            <div class="message received">
+
+                Hi 👋
+
+            </div>
+
+            <div class="message sent">
+
+                Hello! How are you?
+
+            </div>
+
+            <div class="message received">
+
+                I'm doing great. Working on my new web projects.
+
+            </div>
+
+            <div class="message sent">
+
+                Awesome! Keep it up 🚀
+
+            </div>
+
+        </div>
+
+        <div class="chat-input">
+
+            <button id="emojiBtn">
+
+                😊
+
+            </button>
+
+            <button id="attachBtn">
+
+                <i class="fas fa-paperclip"></i>
+
+            </button>
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type a message..."
+            >
+
+            <button
+                id="sendBtn"
+            >
+
+                <i class="fas fa-paper-plane"></i>
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
